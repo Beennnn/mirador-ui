@@ -9,12 +9,7 @@
 
 /** Active tab in the Database page explorer. */
 export type DbTab =
-  | 'health'
-  | 'customer'
-  | 'diagnostics'
-  | 'schema'
-  | 'investigation'
-  | 'performance';
+  'health' | 'customer' | 'diagnostics' | 'schema' | 'investigation' | 'performance';
 
 /**
  * Shape returned by the pgweb REST API (`GET /api/query`) for SQL execution.

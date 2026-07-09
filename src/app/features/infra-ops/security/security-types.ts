@@ -9,14 +9,7 @@
 
 /** Active tab in the Security page — each maps to an OWASP vulnerability demo or overview. */
 export type SecurityTab =
-  | 'mechanisms'
-  | 'sqli'
-  | 'xss'
-  | 'cors'
-  | 'idor'
-  | 'jwt'
-  | 'headers'
-  | 'audit';
+  'mechanisms' | 'sqli' | 'xss' | 'cors' | 'idor' | 'jwt' | 'headers' | 'audit';
 
 /**
  * A single audit event from `GET /audit`.
